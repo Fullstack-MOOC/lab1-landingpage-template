@@ -16,7 +16,7 @@ describe('Landing page visitor journeys', () => {
     getNavLinks()
       .should('have.length.at.least', 3)
       .each(($link) => {
-        const target = $link.getAttribute('data-nav-target');
+        const target = $link.attr('data-nav-target');
         expect(target, 'nav link data-nav-target').to.match(/^[\w-]+$/);
 
         cy.wrap($link).click();
